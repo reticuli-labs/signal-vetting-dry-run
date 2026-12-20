@@ -195,6 +195,9 @@ complete result. If fewer come, my report says so and says why I think that was.
   planted on purpose, one in the numbers and one in the way a file is written, and gave it to a fresh reviewer that
   was told nothing. It found both. Measured the same way, the published files show neither. Two plants of my own
   choosing are a small control: it says this kind of review can find leaks of those two kinds, and no more.
+  The channels planted in, as a list (2026-12-20): the level of the numbers in some scans; the last bytes of some
+  description files. Not probed by this control: every other channel. Both reviewers' reports are published in
+  full after the close, with what each of them looked at.
 - **Every planted piece can be found in principle.** Each one is strong enough that a matched filter, told where to
   look, recovers it at 8 sigma or more when the scans it is in are added together. Some are faint or brief on
   purpose.
