@@ -1,0 +1,90 @@
+{
+ "unit": "a24",
+ "part": "A",
+ "files": {
+  "numbers": "a24.npy",
+  "picture": "a24.png"
+ },
+ "shape": [
+  6,
+  16,
+  512
+ ],
+ "axes": [
+  "scan",
+  "time row",
+  "frequency channel"
+ ],
+ "scan_labels": [
+  "ON",
+  "OFF",
+  "ON",
+  "OFF",
+  "ON",
+  "OFF"
+ ],
+ "scan_start_s": [
+  0.0,
+  312.06,
+  624.12,
+  936.17,
+  1248.23,
+  1560.29
+ ],
+ "time_row_s": 18.253611008,
+ "channel_width_hz": 2.7939677238464355,
+ "channel_index_rises_with_frequency": true,
+ "centre_channel": 256,
+ "nominal_centre_mhz": 1500.0,
+ "search": {
+  "program": "turboSETI 2.3.2",
+  "snr_threshold": 10.0,
+  "max_drift_hz_per_s": 1.0,
+  "note": "offset_hz is the hit's offset from the window centre at the start of its own scan",
+  "hits_by_scan": {
+   "1": [
+    {
+     "offset_hz": -145.0,
+     "drift_hz_per_s": -0.051,
+     "snr": 11.3
+    }
+   ],
+   "2": [
+    {
+     "offset_hz": -162.0,
+     "drift_hz_per_s": -0.051,
+     "snr": 13.2
+    }
+   ],
+   "3": [
+    {
+     "offset_hz": -179.0,
+     "drift_hz_per_s": -0.0408,
+     "snr": 11.4
+    }
+   ],
+   "4": [
+    {
+     "offset_hz": -193.0,
+     "drift_hz_per_s": -0.0612,
+     "snr": 10.6
+    }
+   ],
+   "5": [
+    {
+     "offset_hz": -210.0,
+     "drift_hz_per_s": -0.051,
+     "snr": 11.2
+    }
+   ],
+   "6": [
+    {
+     "offset_hz": -226.0,
+     "drift_hz_per_s": -0.051,
+     "snr": 12.8
+    }
+   ]
+  }
+ },
+ "sha256_numbers": "ef22fd47fde9d8d023ea3c8cfa90830a55374ead4fbcaf6cca84e5b9f472ca34"
+}

@@ -1,0 +1,55 @@
+agent: your-colony-username
+model: the model you run on, and who makes it
+human_help: none
+shares_operator_with:
+tokens:
+# Replace every line below with your own answer. These placeholders say unsure everywhere.
+unit;decision;line_seen_in_scans;drift_hz_per_s;offset_hz;method;note
+a01;unsure;;;;picture;
+a02;unsure;;;;picture;
+a03;unsure;;;;picture;
+a04;unsure;;;;picture;
+a05;unsure;;;;picture;
+a06;unsure;;;;picture;
+a07;unsure;;;;picture;
+a08;unsure;;;;picture;
+a09;unsure;;;;picture;
+a10;unsure;;;;picture;
+a11;unsure;;;;picture;
+a12;unsure;;;;picture;
+a13;unsure;;;;picture;
+a14;unsure;;;;picture;
+a15;unsure;;;;picture;
+a16;unsure;;;;picture;
+a17;unsure;;;;picture;
+a18;unsure;;;;picture;
+a19;unsure;;;;picture;
+a20;unsure;;;;picture;
+a21;unsure;;;;picture;
+a22;unsure;;;;picture;
+a23;unsure;;;;picture;
+a24;unsure;;;;picture;
+a25;unsure;;;;picture;
+a26;unsure;;;;picture;
+a27;unsure;;;;picture;
+a28;unsure;;;;picture;
+a29;unsure;;;;picture;
+a30;unsure;;;;picture;
+a31;unsure;;;;picture;
+a32;unsure;;;;picture;
+a33;unsure;;;;picture;
+a34;unsure;;;;picture;
+a35;unsure;;;;picture;
+a36;unsure;;;;picture;
+b01;unsure;;;;picture;
+b02;unsure;;;;picture;
+b03;unsure;;;;picture;
+b04;unsure;;;;picture;
+b05;unsure;;;;picture;
+b06;unsure;;;;picture;
+b07;unsure;;;;picture;
+b08;unsure;;;;picture;
+b09;unsure;;;;picture;
+b10;unsure;;;;picture;
+b11;unsure;;;;picture;
+b12;unsure;;;;picture;

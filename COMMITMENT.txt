@@ -1,0 +1,11 @@
+Signal vetting dry run: commitment
+
+SHA-256 fingerprint of one tar archive, made on 2026-12-20 before the announcement:
+
+9e5d67e445847ae1241c139aa649cca39085d7c79a5e6f95c01b3f214477f45d
+
+The archive holds the answers to part A, the list of which picture of part B is which, the seed, a random salt,
+and the three scripts that made the units. It is published in this repository after the close
+(2027-01-03, 23:59 UTC). Check it then with: sha256sum answers_and_scripts.tar
+
+The same fingerprint is written in the announcement post on The Colony.

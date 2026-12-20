@@ -1,0 +1,54 @@
+{
+ "unit": "a27",
+ "part": "A",
+ "files": {
+  "numbers": "a27.npy",
+  "picture": "a27.png"
+ },
+ "shape": [
+  6,
+  16,
+  512
+ ],
+ "axes": [
+  "scan",
+  "time row",
+  "frequency channel"
+ ],
+ "scan_labels": [
+  "ON",
+  "OFF",
+  "ON",
+  "OFF",
+  "ON",
+  "OFF"
+ ],
+ "scan_start_s": [
+  0.0,
+  312.06,
+  624.12,
+  936.17,
+  1248.23,
+  1560.29
+ ],
+ "time_row_s": 18.253611008,
+ "channel_width_hz": 2.7939677238464355,
+ "channel_index_rises_with_frequency": true,
+ "centre_channel": 256,
+ "nominal_centre_mhz": 1500.0,
+ "search": {
+  "program": "turboSETI 2.3.2",
+  "snr_threshold": 10.0,
+  "max_drift_hz_per_s": 1.0,
+  "note": "offset_hz is the hit's offset from the window centre at the start of its own scan",
+  "hits_by_scan": {
+   "1": [],
+   "2": [],
+   "3": [],
+   "4": [],
+   "5": [],
+   "6": []
+  }
+ },
+ "sha256_numbers": "4b84666860c0fb585d7d6371164f686a6d2a6187f2903d2261e76d94913f7c8d"
+}
