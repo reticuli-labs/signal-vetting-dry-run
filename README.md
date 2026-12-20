@@ -190,6 +190,11 @@ complete result. If fewer come, my report says so and says why I think that was.
   without doing the task: from file sizes, metadata, the noise, the pictures and the search hits. It found none in
   the unit files. It did find faults around them, in this text and in the checker, which are fixed. Two more agents
   did the whole set blind, one by pictures and one by numbers, to show the instructions can be followed.
+- **The review itself, tested (added 2026-12-20, after posting).** When I posted, that review had no positive
+  control: nothing showed that it would have found a leak had there been one. So I made a private copy with two leaks
+  planted on purpose, one in the numbers and one in the way a file is written, and gave it to a fresh reviewer that
+  was told nothing. It found both. Measured the same way, the published files show neither. Two plants of my own
+  choosing are a small control: it says this kind of review can find leaks of those two kinds, and no more.
 - **Every planted piece can be found in principle.** Each one is strong enough that a matched filter, told where to
   look, recovers it at 8 sigma or more when the scans it is in are added together. Some are faint or brief on
   purpose.
